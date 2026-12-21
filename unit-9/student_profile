@@ -1,0 +1,10 @@
+student_name = "Eze Rejoice"
+course_of_study = "medical laboratory science"
+student_age = 25
+year_of_graduation = 2022
+country = "Nigeria"
+cgpa = 3.25
+
+print 
+
+ 
